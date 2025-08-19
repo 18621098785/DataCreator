@@ -1,6 +1,22 @@
 # 自动数据蒸馏工具 (DataSetCreator)
 
-一个功能强大的数据集管理和处理工具，支持从多个平台下载、预览、处理和转换数据集。提供直观的Web界面和命令行接口。
+<div align="center">
+
+[![GitHub stars](https://img.shields.io/github/stars/18621098785/DataCreator?style=social)](https://github.com/18621098785/DataCreator/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/18621098785/DataCreator?style=social)](https://github.com/18621098785/DataCreator/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/18621098785/DataCreator)](https://github.com/18621098785/DataCreator/issues)
+[![GitHub license](https://img.shields.io/github/license/18621098785/DataCreator)](https://github.com/18621098785/DataCreator/blob/main/LICENSE)
+
+[![Python Version](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/downloads/)
+[![Gradio](https://img.shields.io/badge/gradio-4.0%2B-orange)](https://gradio.app/)
+[![HuggingFace](https://img.shields.io/badge/🤗-HuggingFace-yellow)](https://huggingface.co/)
+[![ModelScope](https://img.shields.io/badge/ModelScope-blue)](https://modelscope.cn/)
+
+**一个功能强大的数据集管理和处理工具，支持从多个平台下载、预览、处理和转换数据集。**
+
+[🚀 快速开始](#-快速开始) • [📖 文档](CONTRIBUTORS.md) • [🤝 贡献](CONTRIBUTING.md) • [👥 团队](TEAM.md) • [💬 讨论](https://github.com/18621098785/DataCreator/discussions)
+
+</div>
 
 ## 🚀 主要功能
 
@@ -264,10 +280,36 @@ pip install pyarrow==14.0.2 numpy==1.26.4 datasets==2.14.0
 
 感谢所有为这个项目做出贡献的开发者！
 
-<!-- 贡献者列表将自动更新 -->
+#### 核心维护者
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/18621098785">
+        <img src="https://github.com/18621098785.png" width="100px;" alt=""/>
+        <br />
+        <sub><b>18621098785</b></sub>
+        <br />
+        <sub>项目创建者 & 核心维护者</sub>
+        <br />
+        📧 <a href="mailto:3303064771@qq.com">联系</a>
+      </a>
+    </td>
+  </tr>
+</table>
+
+#### 所有贡献者
+感谢每一位贡献者！您的每一个PR都让这个项目变得更好。
+
+<!-- 自动生成的贡献者头像墙 -->
 <a href="https://github.com/18621098785/DataCreator/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=18621098785/DataCreator" />
+  <img src="https://contrib.rocks/image?repo=18621098785/DataCreator&max=100" alt="贡献者" />
 </a>
+
+#### 贡献统计
+- 🔢 总提交数: [![GitHub commits](https://img.shields.io/github/commit-activity/m/18621098785/DataCreator)](https://github.com/18621098785/DataCreator/commits/main)
+- 👥 贡献者数量: [![GitHub contributors](https://img.shields.io/github/contributors/18621098785/DataCreator)](https://github.com/18621098785/DataCreator/graphs/contributors)
+- ⭐ Stars: [![GitHub stars](https://img.shields.io/github/stars/18621098785/DataCreator?style=social)](https://github.com/18621098785/DataCreator/stargazers)
+- 🍴 Forks: [![GitHub forks](https://img.shields.io/github/forks/18621098785/DataCreator?style=social)](https://github.com/18621098785/DataCreator/network/members)
 
 ## 📄 许可证
 

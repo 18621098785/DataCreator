@@ -1,0 +1,59 @@
+name: Contributors
+
+on:
+  schedule:
+    - cron: "0 0 * * 0" # 每周日午夜运行
+  workflow_dispatch: # 允许手动触发
+  push:
+    branches: [ main ]
+
+jobs:
+  contributors:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+
+    - name: Update contributors in README
+      uses: akhilmhdh/contributors-readme-action@v2.3.6
+      with:
+        image_size: 80
+        columns_per_row: 6
+        committer_username: "github-actions[bot]"
+        committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+    - name: Update CONTRIBUTORS.md
+      uses: coderabbitai/contributor-update-action@v1
+      with:
+        token: ${{ secrets.GITHUB_TOKEN }}
+        path: CONTRIBUTORS.md
+        
+  update-stats:
+    runs-on: ubuntu-latest
+    needs: contributors
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+      
+    - name: Generate contribution stats
+      run: |
+        echo "# 📊 项目统计" > STATS.md
+        echo "" >> STATS.md
+        echo "## 📈 代码统计" >> STATS.md
+        echo "- 总文件数: $(find . -name '*.py' | wc -l)" >> STATS.md
+        echo "- 总代码行数: $(find . -name '*.py' -exec wc -l {} + | tail -1 | awk '{print $1}')" >> STATS.md
+        echo "- 最后更新: $(date)" >> STATS.md
+        echo "" >> STATS.md
+        echo "## 👥 贡献者统计" >> STATS.md
+        echo "- 总贡献者: $(git log --format='%an' | sort -u | wc -l)" >> STATS.md
+        echo "- 总提交数: $(git rev-list --all --count)" >> STATS.md
+        
+    - name: Commit stats
+      run: |
+        git config --local user.email "action@github.com"
+        git config --local user.name "GitHub Action"
+        git add STATS.md
+        git commit -m "📊 自动更新项目统计" || exit 0
+        git push
