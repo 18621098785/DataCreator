@@ -243,11 +243,31 @@ pip install pyarrow==14.0.2 numpy==1.26.4 datasets==2.14.0
 
 ## 🤝 贡献指南
 
+我们热烈欢迎社区贡献！请阅读我们的 [贡献指南](CONTRIBUTING.md) 了解详细信息。
+
+### 快速开始贡献
+
 1. Fork 项目
 2. 创建功能分支 (`git checkout -b feature/AmazingFeature`)
 3. 提交更改 (`git commit -m 'Add some AmazingFeature'`)
 4. 推送到分支 (`git push origin feature/AmazingFeature`)
 5. 创建 Pull Request
+
+### 贡献方式
+
+- 🐛 **报告Bug**: 使用 [Bug报告模板](/.github/ISSUE_TEMPLATE/bug_report.md)
+- ✨ **功能建议**: 使用 [功能请求模板](/.github/ISSUE_TEMPLATE/feature_request.md)
+- 💻 **代码贡献**: 阅读 [开发指南](CONTRIBUTING.md#开发环境设置)
+- 📚 **文档改进**: 帮助完善文档和示例
+
+### 🏆 贡献者
+
+感谢所有为这个项目做出贡献的开发者！
+
+<!-- 贡献者列表将自动更新 -->
+<a href="https://github.com/18621098785/DataCreator/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=18621098785/DataCreator" />
+</a>
 
 ## 📄 许可证
 
